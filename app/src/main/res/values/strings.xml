@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mapeador de Control TV</string>
+    <string name="service_label">Mapeador de Control TV</string>
+    <string name="accessibility_service_description">Detecta las teclas del control (como los botones de color) y las convierte en Atrás, Volumen u otras acciones. Solo filtra pulsaciones de teclas; no lee el contenido de la pantalla ni envía datos a ningún sitio.</string>
+</resources>

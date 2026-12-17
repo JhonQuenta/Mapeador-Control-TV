@@ -17,6 +17,7 @@ App para Android TV (pensada para la Xiaomi TV 4S de 43") que reasigna los boton
 - **Android TV 6.0 o superior** (probado a compilar con `minSdk 23`, `targetSdk 36`).
 - **ABI `armeabi-v7a`**: la app está escrita en Java puro y no incluye librerías nativas (`.so`), así que el APK es universal y funciona en TVs ARM de 32 bits (`armeabi-v7a`) y de 64 bits. En `app/build.gradle` se dejó `abiFilters 'armeabi-v7a'` por si en el futuro se añade código nativo.
 - APK listo para instalar: `dist/MapeadorControlTV-v1.1-armeabi-v7a.apk` (equivale al debug generado por Gradle).
+- Descarga directa: [Releases del repositorio](https://github.com/JhonQuenta/Mapeador-Control-TV/releases/latest).
 
 ## Instalación
 
